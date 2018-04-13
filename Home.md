@@ -4,4 +4,6 @@ This is a simple authentication system that I am making for fun in my spare time
 ## Features
 The current version of LoginAccess (3.1.1) includes
 ### Games
+* [Maths Quiz](https://github.com/elephant03/LoginAccess/wiki/Maths-Quiz)
+### Tools
 * 
