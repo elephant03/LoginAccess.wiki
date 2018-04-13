@@ -6,4 +6,5 @@ The current version of LoginAccess (3.1.1) includes
 ### Games
 * [Maths Quiz](https://github.com/elephant03/LoginAccess/wiki/Maths-Quiz)
 ### Tools
-* 
+* [Calculator](https://github.com/elephant03/LoginAccess/wiki/Calcualtor)
+* [Adverages](https://github.com/elephant03/LoginAccess/wiki/Adverages)
